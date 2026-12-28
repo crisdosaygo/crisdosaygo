@@ -19,6 +19,7 @@
 
 ## Current Projects
 
+- 🆕 🌍 **[NotGoogle.earth](https://notgoogle.earth)** - A globe of 130+ games and 3D worlds people have made of real cities. Pick a place and play it
 - 🆕 🌳 **[TDF](https://trees.dosaygo.com)** - Tree Grower captures live browsing into portable `.tdf` archives; the free Tree Player replays them offline — dn, grown up ([repo](https://github.com/DO-SAY-GO/tdf))
 - 🆕 **[FreedomLang](https://github.com/DO-SAY-GO/freelang)** · **[freelang.dev](https://freelang.dev)** - A small AOT systems language: no libc, no VM, no hidden jobs.
 - 🛸 **[Hyper Grid Systems](https://hypergrid.systems/war.gov-ufo-viewer/microfilm5?frame=4&page=5)** - The war.gov/UFO Release archive as one giant 385k-frame microfilm reel — scrub, seek, and play documents and videos 
